@@ -1,0 +1,12 @@
+----------------------------------------------
+CRASH: Tue Apr 11 17:52:17 CEST 2017
+Start Line: ./hlds_linux -game cstrike +ip 87.98.241.203 +port 27015 +maxplayers 32 +s ys_ticrate 300 +map de_dust2 +servercfgfile server.cfg
+----------------------------------------------
+CRASH: Thu 28 Dec 22:32:58 CET 2017
+Start Line: ./hlds_linux -game cstrike +ip 178.32.137.193 +port 27022 +maxplayers 32 +map de_dust2 +mapchangecfgfile server.cfg +fps_max 500 +sys_ticrate 500 -pingboost 2
+----------------------------------------------
+CRASH: Sat  6 Jan 06:53:29 CET 2018
+Start Line: ./hlds_linux -game cstrike +ip 178.32.137.193 +port 27022 +maxplayers 32 +sys_ticrate 300 +map de_dust2 +servercfgfile server.cfg -pingboost 2
+----------------------------------------------
+CRASH: Mon 15 Jan 00:40:16 CET 2018
+Start Line: ./hlds_linux -game cstrike +ip 178.32.137.193 +port 27022 +maxplayers 32 +sys_ticrate 300 +map de_dust2 +servercfgfile server.cfg -pingboost 2
